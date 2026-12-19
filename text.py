@@ -1,1 +1,1 @@
-asdfa
+print('teste')
